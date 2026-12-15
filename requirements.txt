@@ -1,6 +1,6 @@
 django==6.1.4
 
-psycopg[binary,pool]==3.3.9
+psycopg[binary,pool]==3.3.10
 
 # Code checking
 pycodestyle==2.15.0
